@@ -1,10 +1,10 @@
 package com.example;
 
 public class Main {
-    public static double calcularTotal(double valor, double imposto, double taxa) {
-        if (valor > 200.0) {
-            return valor - (valor * imposto);
+    public static double calcularTotal(double VALOR, double PROMOCAO, double TAXA) {
+        if (VALOR > 200.0) {
+            return VALOR - (VALOR * PROMOCAO);
         }
-        return valor + taxa;
+        return VALOR + TAXA;
     }
     }
