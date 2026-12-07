@@ -1,11 +1,10 @@
 package com.example;
 
 public class Main {
-    public static boolean ver(int idade) {
-
-        if (idade >= 18) {
-            return true;
+    public static double calcularTotal(double valor, double imposto, double taxa) {
+        if (valor > 200.0) {
+            return valor - (valor * imposto);
         }
-        return false;
+        return valor + taxa;
     }
-}
+    }
